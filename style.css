@@ -1,0 +1,31 @@
+body {
+  font-family: sans-serif;
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  margin: 0.5rem 0;
+}
+.fav {
+  border: none;
+  background: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.name {
+  cursor: pointer;
+  text-decoration: underline;
+}
+.posts {
+  list-style: disc;
+  margin: 0.3rem 0 0.6rem 3rem;
+  color: #444;
+}
+.posts li {
+  margin: 0.2rem 0;
+}
